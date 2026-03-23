@@ -1,0 +1,21 @@
+### Test Hello endpoint
+GET http://localhost:8080/hello
+Authorization: Basic user 400e7930-f8a8-4271-9076-c982ff901ca9
+### Get
+GET http://localhost:8080/hello
+Authorization: Basic admin adminPass
+###
+# @no-cookie-jar
+GET http://localhost:8080/hello
+Authorization: Basic alex password
+###
+GET http://localhost:8080/public
+###
+GET http://localhost:8080/products
+Authorization: Basic alex password
+###
+GET http://localhost:8080/products/1
+Authorization: Basic alex password
+###
+POST http://localhost:8080/products
+Authorization: Basic admin password
